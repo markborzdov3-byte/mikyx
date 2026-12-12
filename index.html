@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ВАНЯ // MIKYX — Личный Архив Фрика</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo" onclick="openPage('home', document.querySelector('.nav-btn'))">
+                ВАНЯ <span>//</span> MIKYX
+            </div>
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <button class="nav-btn active" onclick="openPage('home', this)">Главная</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-btn" onclick="openPage('bio', this)">Биография</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-btn" onclick="openPage('success', this)">История успеха</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-btn" id="misc-main-btn">Разное ▾</button>
+                    <div class="dropdown-menu">
+                        <button class="dropdown-item" onclick="openPage('fishing', this, true)">Ваня: Рыбалка</button>
+                        <button class="dropdown-item" onclick="openPage('dota', this, true)">Dota 2: История успеха</button>
+                        <button class="dropdown-item" onclick="openPage('haircuts', this, true)">Ваня: Стрижки</button>
+                        <button class="dropdown-item" onclick="openPage('prosecutor', this, true)">Ваня: Прокуратура</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. ГЛАВНАЯ -->
+                <!-- 1. ГЛАВНАЯ -->
+        <section id="home" class="page-section active">
+            <div class="hero-grid">
+                <div>
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span> АРХИВ ФРИКА // СПЕЦПРОЕКТ
+                    </div>
+                    <h1 class="hero-title">ЭТОТ САЙТ О <span>ВАНЕ</span> <br>ОН ЖЕ <span>MIKYX</span></h1>
+                    <p class="hero-desc">
+                        Иван Эщкеревич так же известен как "Золотоискатель" , в своей жизни ничего не добился и не добьется ,но мы верим... что так все и будет
+                    </p>
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                        <button class="cyber-btn" onclick="openPage('bio', document.querySelectorAll('.nav-btn')[1])">Открыть досье</button>
+                        <button class="cyber-btn" style="border-color: #ffffff;" onclick="openPage('success', document.querySelectorAll('.nav-btn')[2])">Путь легенды</button>
+                    </div>
+                </div>
+
+                <div class="photo-frame">
+                    <img src="img/reka.jpg" alt="Ваня Mikyx">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. БИОГРАФИЯ -->
+        <section id="bio" class="page-section">
+            <div class="section-header">
+                <h2>Биография & Досье</h2>
+                <p>Основные данные, характеристики и лор персонажа Mikyx</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <span class="card-tag">Профиль</span>
+                    <h3>Кто такой Ваня (Mikyx)</h3>
+                    <p>Иван ,родился где-то в декабре 2013 года. Челочек крайне мерзкий и лицемерный, но когда то он купил мне сок</p>
+                </div>
+
+                <div class="card">
+                    <span class="card-tag">Характеристики</span>
+                    <h3>Боевые показатели</h3>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-label"><span>Харизма и юмор</span><span>Отсутсвует</span></div>
+                        <div class="stat-track"><div class="stat-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-label"><span>Скилл в Dota 2</span><span>Отсутсвует</span></div>
+                        <div class="stat-track"><div class="stat-fill" style="width: 95%;"></div></div>
+                    </div>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-label"><span>Удача на рыбалке</span><span>Везет падлюке</span></div>
+                        <div class="stat-track"><div class="stat-fill" style="width: 88%;"></div></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="card-tag">Цитатник</span>
+                    <h3>Коронные фразы</h3>
+                    <p>Ахереть, похер, нахер, говноед, мразь конченная</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ИСТОРИЯ УСПЕХА -->
+        <section id="success" class="page-section">
+            <div class="section-header">
+                <h2>История успеха</h2>
+                <p>Хронология главных побед, достижений и легендарных моментов</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="card-tag">Этап 01 // Начало пути</span>
+                    <h3>17MMR...</h3>
+                    <p>2025 Иван Mikyx поднялся на 17 строчку в рейтинге ммр всего мира. (с конца правда)</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="card-tag">Этап 02 // Выход на новый уровень</span>
+                    <h3>Отдался Михалычу за шоколадку</h3>
+                    <p>2 часа тоскал кровати дабы заполучить хоть каплю уважения от сплинтера,но получил лишь шоколадку . . .</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="card-tag">Этап 03 // Статус Опущенца</span>
+                    <h3>Финансовый Аутист</h3>
+                    <p>Заработал более 70-и тысяч рублей потратив все на обучение, так и не став умнее...</p>
+                </div>
+            </div>
+        </section>
+        <!-- 4. РАЗНОЕ: ВАНЯ РЫБАЛКА -->
+        <section id="fishing" class="page-section">
+            <div class="section-header">
+                <h2>Ваня: Рыбалка</h2>
+                <p>Трофеи, зацепы, смолка . . . </p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="media-box">
+                        <img src="img/huka.jpg" alt="Рыбалка">
+                        <span></span>
+                    </div>
+                    <span class="card-tag">Трофей дня</span>
+                    <h3>Щука которая так и не уплыла . .  .</h3>
+                    <p>В августе 2026  года ,в самом аномальном месте Югры была выловлена смольская щука превышающая по размерам самого ваню, конечно он как добродушный человек решил ее отпустить(после часовой прогулки на солнце в черном пакете)</p>
+                </div>
+
+                <div class="card">
+                    <div class="media-box">
+                        <span><img src="img/huka2.jpg" alt="Рыбалка"></span>
+                    </div>
+                    <span class="card-tag">Секс игрушка</span>
+                    <h3>ХАХАХАХАХАХАХАХАХАХАХАХАХАХ</h3>
+                    <p>ммм какой ротик </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. РАЗНОЕ: DOTA 2 ИСТОРИЯ УСПЕХА -->
+        <section id="dota" class="page-section">
+            <div class="section-header">
+                <h2>Dota 2: История успеха Mikyx</h2>
+                <p>Путь от первых каток до развала своей кабины на линии</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="media-box">
+                        <!-- ВСТАВЬ СЮДА ФОТО: <img src="ДОТА_1.jpg" alt="Dota 2"> -->
+                        <span><img src="img/ric.jpg" alt="Dota 2"></span>
+                    </div>
+                    <span class="card-tag">Выродок</span>
+                    <h3>Всемирно опозорен</h3>
+                    <p>Играя на пк с лучшими характеристиками, имея пинг около 10, он все равно не сдвинулся дальше 2к ммр. Ну, а что еще от него ожидать</p>
+                </div>
+
+                <div class="card">
+                    <div class="media-box">
+                        <!-- ВСТАВЬ СЮДА ФОТО: <img src="ДОТА_2.jpg" alt="Dota 2"> -->
+                        <span><img src="img/ric1.jpg" alt="Dota 2"></span>
+                    </div>
+                    <span class="card-tag">SUNSET</span>
+                    <h3>Неотразимый тимейт</h3>
+                    <p>На этом историческом кадре запечатлены две противоположности: человек, который в соло вытаскивает безнадежные катки на чистом скилле и холодном расчете, и Mikyx. Пока его тимейт потеет за двоих, делает всю грязь на карте и принимает гениальные макро-решения, Ваня мастерски выполняет роль моральной поддержки (иногда молчаливой, потому что снова в таверне). Но так и быть - без такого балласта побеждать было бы слишком скучно.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. РАЗНОЕ: ВАНЯ СТРИЖКИ -->
+        <section id="haircuts" class="page-section">
+            <div class="section-header">
+                <h2>Ваня: Стрижки</h2>
+                <p>Фонд поддержки всемирно неизвестного барбершопа у церки</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="media-box">
+                        <!-- ВСТАВЬ СЮДА ФОТО: <img src="СТРИЖКА_1.jpg" alt="Стрижка 1"> -->
+                        <span><img src="img/str.imj" alt="Стрижка 1"></span>
+                    </div>
+                    <span class="card-tag">Образ #01</span>
+                    <h3>Баранний пенис</h3>
+                    <p>В июле 2026 олух3000 решил что на его овальную рожу прическа в стиле лобковых волос дагестанца подойдет идеально,но он ошибся</p>
+                </div>
+
+                <div class="card">
+                    <div class="media-box">
+                        <!-- ВСТАВЬ СЮДА ФОТО: <img src="СТРИЖКА_3.jpg" alt="Стрижка 3"> -->
+                        <span><img src="img/str1.imj" alt="Стрижка 3"></span>
+                    </div>
+                    <span class="card-tag">Образ #03</span>
+                    <h3>PEEEEEEEEEEEAK</h3>
+                    <p>я просто незнаю как это обозвать</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. РАЗНОЕ: ВАНЯ Собака -->
+        <section id="prosecutor" class="page-section">
+            <div class="section-header">
+                <h2>Ваня: Савелий...</h2>
+                <p style="color: var(--accent-red); font-weight: 700;">[ ДОСТУП ОГРАНИЧЕН // СОВЕРШЕННО СЕКРЕТНО ]</p>
+            </div>
+
+            <div class="card" style="border-color: var(--accent-red);">
+                <div class="media-box" style="height: 280px;">
+                    <!-- ВСТАВЬ СЮДА ФОТО: <img src="ПРОКУРАТУРА.jpg" alt="Секретно"> -->
+                    <span><img src="img/pro.jpg"> </span>
+                </div>
+                <span class="card-tag">Дело Об изнасиловании MIKYX</span>
+                <h3></h3>
+                <p>Находясь при исполнении Иван Игоревич превышая свои полномочия износиловал бедную собаку,после чего похоронил ее у себя во дворе</p>
+            </div>
+        </section>
+    </main>
+
+        <script>
+        function openPage(pageId, element, isDropdown = false) {
+            const sections = document.querySelectorAll('.page-section');
+            sections.forEach(sec => sec.classList.remove('active'));
+
+            const target = document.getElementById(pageId);
+            if (target) {
+                target.classList.add('active');
+            }
+
+            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.dropdown-item').forEach(item => item.classList.remove('active'));
+
+            if (isDropdown) {
+                const miscBtn = document.getElementById('misc-main-btn');
+                if (miscBtn) miscBtn.classList.add('active');
+                if (element) element.classList.add('active');
+            } else if (element) {
+                element.classList.add('active');
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
